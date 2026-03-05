@@ -1,0 +1,60 @@
+Questão 1
+
+O HeapSort possui complexidade O(n log n) garantida em todos os casos porque utiliza a estrutura de dados heap, que é baseada em uma árvore binária completa. A construção do heap leva tempo O(n) e cada remoção do maior elemento leva O(log n). Como essa remoção acontece n vezes, a complexidade final permanece O(n log n) independentemente da ordem inicial dos dados.
+
+Já o ShellSort não possui complexidade previsível porque seu desempenho depende da sequência de gaps utilizada. Dependendo dessa sequência, o algoritmo pode ter diferentes desempenhos, podendo variar aproximadamente entre O(n log² n) e O(n²).
+
+
+Questão 2
+
+Vetor inicial:
+[30, 12, 45, 6, 18, 3]
+
+a)
+
+Max-Heap:
+
+        45
+       /  \
+     18    30
+    / \    /
+   6  12  3
+
+Representação em vetor:
+[45, 18, 30, 6, 12, 3]
+
+
+b)
+
+Após a primeira extração da raiz (45), ele é trocado com o último elemento e o heap é reorganizado.
+
+Vetor:
+
+[30, 18, 3, 6, 12, 45]
+
+
+Questão 3
+
+I – ShellSort é estável. (falso)
+
+II – HeapSort utiliza estrutura baseada em árvore binária completa. (verdadeiro)
+
+III – HeapSort depende da sequência de gaps. (falso)
+
+IV – ShellSort é uma melhoria do Insertion Sort. (verdadeiro)
+
+Alternativa correta:
+
+A) Apenas II e IV
+
+
+Questão 4
+
+Em um sistema que processa milhões de registros diariamente, o algoritmo mais indicado é o HeapSort. Isso acontece porque ele possui complexidade garantida de O(n log n) em todos os casos, oferecendo maior previsibilidade de desempenho. Já o ShellSort pode ter desempenho variável dependendo da sequência de gaps utilizada. Por isso, para grandes volumes de dados e sistemas críticos, o HeapSort é mais confiável.
+
+
+Questão 5
+
+A estrutura heap pode ser utilizada para implementar filas de prioridade. Nesse tipo de estrutura, o elemento com maior ou menor prioridade pode ser acessado rapidamente.
+
+Nos algoritmos de grafos, o heap é utilizado para otimizar a escolha do próximo vértice a ser processado. Um exemplo é o algoritmo de Dijkstra, que usa uma fila de prioridade baseada em heap para selecionar o vértice com a menor distância conhecida até o momento.
